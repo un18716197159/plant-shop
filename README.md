@@ -2,7 +2,7 @@
 
 A complete, fast online store for a small shop. Customers browse, filter, pick options, fill a cart and check out. No framework and no build step: it opens straight from GitHub Pages or any web host.
 
-**Live demo:** open `index.html`, or the GitHub Pages link in the repo description.
+**Live demo:** https://un18716197159.github.io/plant-shop/
 
 ![Grønn store](screenshot.jpg)
 
